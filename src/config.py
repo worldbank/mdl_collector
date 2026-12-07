@@ -19,6 +19,7 @@ class SourceConfig:
     dataset_url: str
     schema: Mapping[str, str]
     headers: Mapping[str, str] | None = None
+    metadata_drop_columns: tuple[str, ...] = ()
 
     @property
     def metadata_file(self) -> Path:
@@ -47,6 +48,8 @@ SOURCES = (
                 "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
             )
         },
+        # Live view/download counters change every run and would rewrite the file.
+        metadata_drop_columns=("total_views", "total_downloads"),
     ),
     SourceConfig(
         name="worldbank",

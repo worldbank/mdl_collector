@@ -56,7 +56,9 @@ def fetch_metadata(source: SourceConfig) -> pd.DataFrame:
             f"{source.label} metadata response is missing {path}"
         ) from exc
 
-    metadata = pd.DataFrame(data)
+    metadata = pd.DataFrame(data).drop(
+        columns=list(source.metadata_drop_columns), errors="ignore"
+    )
     if metadata.empty or "id" not in metadata.columns:
         raise ValueError(f"{source.label} returned no usable metadata records")
     try:

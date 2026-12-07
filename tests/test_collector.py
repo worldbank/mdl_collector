@@ -1,3 +1,4 @@
+from dataclasses import replace
 import logging
 from pathlib import Path
 import tempfile
@@ -58,6 +59,17 @@ class CollectorTests(unittest.TestCase):
             metadata = collector.fetch_metadata(self.source)
 
         self.assertEqual(metadata["id"].tolist(), [1, 2])
+
+    def test_fetch_metadata_drops_volatile_columns(self):
+        source = replace(self.source, metadata_drop_columns=("total_views",))
+        with patch.object(
+            collector,
+            "fetch_json",
+            return_value={"records": [{"id": 1, "total_views": 10}]},
+        ):
+            metadata = collector.fetch_metadata(source)
+
+        self.assertEqual(metadata.columns.tolist(), ["id"])
 
     def test_string_metadata_id_matches_integer_archive_id(self):
         pd.DataFrame({"id": [1], "title": ["Existing"]}).to_csv(

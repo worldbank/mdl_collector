@@ -42,7 +42,7 @@ Each microdata library has its own subfolder. The records are saved in the follo
 
 Detailed records are append-only: an ID is fetched when first seen and is not refreshed on later runs. Removed catalog IDs therefore remain in `datasets.csv` as archived records.
 
-**Note on UNHCR metadata updates**: The UNHCR API returns live statistics (`total_views`, `total_downloads`) that change frequently. This means the `metadata.csv` file for UNHCR will show changes on most runs even when no new datasets are added, as view counts are updated.
+**Note on UNHCR metadata**: The UNHCR API also returns live statistics (`total_views`, `total_downloads`). They change on every run, so they are dropped from `metadata.csv`: the file only changes when the catalog itself changes.
 
 ## Schema Management
 
