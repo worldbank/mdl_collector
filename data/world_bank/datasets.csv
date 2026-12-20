@@ -225892,3 +225892,524 @@ The 2024/2025 EPA represents the 32nd edition of the survey.",,,,,Identical to a
 8700,,,[{'tag': 'NODOI'}],FSM_2006_SES-PROCFISH_v01_M_v01_A_ESS,Socio-Economic Survey PROCFish/C 2006,,SES-PROCFISH 2006,,,,,"[{'name': 'Reef Fisheries Observatory', 'role': 'Technical assistance'}, {'name': 'National Department of Resources and Development', 'affiliation': 'Government of the Federated States of Micronesia', 'role': 'In-country assistance'}, {'name': 'Yap Department of Resources and Development', 'affiliation': 'Government of the Federated States of Micronesia', 'role': 'In-country assistance'}, {'name': 'Chuck Department of Marine Resources', 'affiliation': 'Government of the Federated States of Micronesia', 'role': 'In-country assistance'}, {'name': 'Kosrae Marine Resources Division', 'affiliation': 'Government of the Federated States of Micronesia', 'role': 'In-country assistance'}, {'name': 'Pohnpei Fisheries', 'affiliation': 'Government of the Federated States of Micronesia', 'role': 'In-country assistance'}]",,,,"[{'name': 'European Commission', 'role': 'Funding'}]",,,"[{'name': 'Coastal Fisheries Programme', 'affiliation': 'Pacific Community (SPC)', 'uri': 'https://coastfish.spc.int/contact-us?lang=en'}]",,,,Socio-Economic/Monitoring Survey [hh/sems],"In late 2003/early 2004, the Pacific Community (SPC) conducted a survey of several Pacific regional fisheries authorities to identify the types of socioeconomic information needed to support reef fisheries management. In 2007, PROCFish/C project conducted fieldwork in Cook Islands in four different sites.",,,,,Identical to a metadata (FSM_2006_SES_PROCFISH_v01_M_v01_A_ESS) published on FAO microdata repository (https://microdata.fao.org/index.php/catalog). Some of the metadata fields have been edited.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 8701,,,[{'tag': 'NODOI'}],GIN_2025_EE_v01_M_v01_A_ESS,Livestock Survey 2025,,EE 2025,,,,,"[{'name': 'National Directorate of Veterinary Services (Direction Nationale des Services Vétérinaires)', 'affiliation': 'Ministry of Livestock (Ministère de l’Élevage)', 'role': 'Support for questionnaire development, enumerator training, supervision, data processing, and report preparation.'}, {'name': 'National Directorate of Food and Animal Production (Direction Nationale de l’Alimentation et des Productions Animales)', 'affiliation': 'Ministry of Livestock (Ministère de l’Élevage)', 'role': 'Support for questionnaire development, enumerator training, supervision, data processing, and report preparation.'}, {'name': 'Strategy and Development Office (Bureau de Stratégie et de Développement)', 'affiliation': 'Ministry of Agriculture (Ministère de l’Agriculture)', 'role': 'Support for questionnaire development, enumerator training, supervision, data processing, and report preparation.'}, {'name': 'National Institute of Statistics (Institut National de la Statistique, INS)', 'affiliation': 'Ministry of Planning and International Cooperation (Ministère du Plan et de la Coopération Internationale)', 'role': 'Support for questionnaire development, enumerator training, supervision, data processing, and report preparation.'}, {'name': 'Food and Agriculture Organization of the United Nations', 'abbr': 'FAO', 'affiliation': 'United Nations', 'role': 'Technical support for the collection, processing, analysis, and dissemination of data'}]",,,,"[{'name': 'Government of Guinea (État de Guinée)', 'role': 'Funding of technical personnel'}, {'name': 'Project for the Harmonization and Improvement of Statistics in West and Central Africa (Projet sur l’harmonisation et l’amélioration des statistiques en Afrique de l’Ouest et du Centre, PHASAOC)', 'role': 'Funding of the survey, excluding technical personnel'}, {'name': 'Commercial Agriculture Development Project in Guinea (Projet de développement de l’agriculture commerciale en Guinée, PDACG)', 'role': 'Funding of the survey, excluding technical personnel'}]",,,"[{'name': 'ANASA', 'affiliation': 'Ministry of Agriculture (Ministère de l’Agriculture)', 'email': 'contacts@anasa.gov.gn', 'uri': 'https://anasa.gov.gn/'}, {'name': 'Data collection team', 'affiliation': 'ANASA', 'email': 'collecte.anasa@gmail.com'}]",,,,Agricultural Survey [ag/oth],,,,,,Identical to a metadata (GIN_2025_EE_v01_M_v01_A_ESS) published on FAO microdata repository (https://microdata.fao.org/index.php/catalog). Some of the metadata fields have been edited.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 8702,,,,NGA_2023_AFBS_v01_M,Agricultural Finance Baseline Survey 2023,,AFBS 2023,,,,,,,,,,,,,,,,Other Household Survey [hh/oth],"The baseline survey was conducted as part of an agricultural credit impact evaluation in 11 LGAs across Kaduna, Nigeria. The survey was administered to male and female farmers who were eligible for the program, collecting data on their households, farm activities, and other well-being indicators.",,,,,Version 01 (December 2026),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+8703,,,,GTM_2010-2025_JMR_v01_M,Joint Food Security Monitor,"Guatemala, 336 areas, 2009-01-01 - 2026-11-01, version 2026-12-14",Joint Monitoring Report (JMR) data,,,,,,,,"For details on the terms and conditions for usage of the data, please refer to the Terms and Conditions when accessing the microdata.","[{'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0728', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}, {'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0828', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}]",,,"[{'name': 'Data Help Desk', 'affiliation': 'World Bank, Development Data Group', 'email': 'https://datahelpdesk.worldbank.org/'}]",,,,Ongoing food security assessment in Guatemala,"The Joint Food Security Monitor country pages provide live datasets compiled and updated monthly by the World Bank–led Joint Monitoring Report (JMR) team. These datasets draw on publicly available food-security-related data and statistical modeling techniques.
+
+Each dataset provides a combination of raw data, transformed indicators, binary alerts, and population exposure estimates. The alerts are raised using the transformed indicator data at thresholds that best anticipate historical food insecurity escalations. The alert levels are categorized as Typical (no alert), Heightened, or Critical risks of escalation. The population estimates are generated using regression techniques.
+
+The datasets are continually updated and refined as new data become available.
+
+The following country pages are part of this series:
+
+•	World: https://microdata.worldbank.org/index.php/catalog/study/WLD_2010-2025_JMR_v01_M
+•	Afghanistan: https://microdata.worldbank.org/index.php/catalog/study/AFG_2010-2025_JMR_v01_M
+•	Burkina Faso: https://microdata.worldbank.org/index.php/catalog/study/BFA_2010-2025_JMR_v01_M
+•	Cameroon: https://microdata.worldbank.org/index.php/catalog/study/CMR_2010-2025_JMR_v01_M
+•	Democratic Republic of the Congo: https://microdata.worldbank.org/index.php/catalog/study/COD_2010-2025_JMR_v01_M
+•	Ethiopia: https://microdata.worldbank.org/index.php/catalog/study/ETH_2010-2025_JMR_v01_M
+•	Guatemala: https://microdata.worldbank.org/index.php/catalog/study/GTM_2010-2025_JMR_v01_M
+•	Haiti: https://microdata.worldbank.org/index.php/catalog/study/HTI_2010-2025_JMR_v01_M
+•	Kenya: https://microdata.worldbank.org/index.php/catalog/study/KEN_2010-2025_JMR_v01_M
+•	Madagascar: https://microdata.worldbank.org/index.php/catalog/study/MDG_2010-2025_JMR_v01_M
+•	Mali: https://microdata.worldbank.org/index.php/catalog/study/MLI_2010-2025_JMR_v01_M
+•	Mozambique: https://microdata.worldbank.org/index.php/catalog/study/MOZ_2010-2025_JMR_v01_M
+•	Malawi: https://microdata.worldbank.org/index.php/catalog/study/MWI_2010-2025_JMR_v01_M
+•	Niger: https://microdata.worldbank.org/index.php/catalog/study/NER_2010-2025_JMR_v01_M
+•	Nigeria: https://microdata.worldbank.org/index.php/catalog/study/NGA_2010-2025_JMR_v01_M
+•	Sudan: https://microdata.worldbank.org/index.php/catalog/study/SDN_2010-2025_JMR_v01_M
+•	Somalia: https://microdata.worldbank.org/index.php/catalog/study/SOM_2010-2025_JMR_v01_M
+•	South Sudan: https://microdata.worldbank.org/index.php/catalog/study/SSD_2010-2025_JMR_v01_M
+•	Chad: https://microdata.worldbank.org/index.php/catalog/study/TCD_2010-2025_JMR_v01_M
+•	Uganda: https://microdata.worldbank.org/index.php/catalog/study/UGA_2010-2025_JMR_v01_M
+•	Yemen: https://microdata.worldbank.org/index.php/catalog/study/YEM_2010-2025_JMR_v01_M
+•	Burundi: https://microdata.worldbank.org/index.php/catalog/study/BDI_2010-2025_JMR_v01_M
+•	Central African Republic: https://microdata.worldbank.org/index.php/catalog/study/CAF_2010-2025_JMR_v01_M
+•	Ghana: https://microdata.worldbank.org/index.php/catalog/study/GHA_2010-2025_JMR_v01_M
+•	Gambia: https://microdata.worldbank.org/index.php/catalog/study/GMB_2010-2025_JMR_v01_M
+•	Lebanon: https://microdata.worldbank.org/index.php/catalog/study/LBN_2010-2025_JMR_v01_M
+•	Liberia: https://microdata.worldbank.org/index.php/catalog/study/LBR_2010-2025_JMR_v01_M
+•	Lesotho: https://microdata.worldbank.org/index.php/catalog/study/LSO_2010-2025_JMR_v01_M
+•	Mauritania: https://microdata.worldbank.org/index.php/catalog/study/MRT_2010-2025_JMR_v01_M
+•	Senegal: https://microdata.worldbank.org/index.php/catalog/study/SEN_2010-2025_JMR_v01_M
+•	Sierra Leone: https://microdata.worldbank.org/index.php/catalog/study/SLE_2010-2025_JMR_v01_M
+•	Eswatini: https://microdata.worldbank.org/index.php/catalog/study/SWZ_2010-2025_JMR_v01_M",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+8704,,,,UGA_2010-2025_JMR_v01_M,Joint Food Security Monitor,"Uganda, 135 areas, 2009-01-01 - 2026-11-01, version 2026-12-14",Joint Monitoring Report (JMR) data,,,,,,,,"For details on the terms and conditions for usage of the data, please refer to the Terms and Conditions when accessing the microdata.","[{'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0728', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}, {'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0828', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}]",,,"[{'name': 'Data Help Desk', 'affiliation': 'World Bank, Development Data Group', 'email': 'https://datahelpdesk.worldbank.org/'}]",,,,Ongoing food security assessment in Uganda,"The Joint Food Security Monitor country pages provide live datasets compiled and updated monthly by the World Bank–led Joint Monitoring Report (JMR) team. These datasets draw on publicly available food-security-related data and statistical modeling techniques.
+
+Each dataset provides a combination of raw data, transformed indicators, binary alerts, and population exposure estimates. The alerts are raised using the transformed indicator data at thresholds that best anticipate historical food insecurity escalations. The alert levels are categorized as Typical (no alert), Heightened, or Critical risks of escalation. The population estimates are generated using regression techniques.
+
+The datasets are continually updated and refined as new data become available.
+
+The following country pages are part of this series:
+
+•	World: https://microdata.worldbank.org/index.php/catalog/study/WLD_2010-2025_JMR_v01_M
+•	Afghanistan: https://microdata.worldbank.org/index.php/catalog/study/AFG_2010-2025_JMR_v01_M
+•	Burkina Faso: https://microdata.worldbank.org/index.php/catalog/study/BFA_2010-2025_JMR_v01_M
+•	Cameroon: https://microdata.worldbank.org/index.php/catalog/study/CMR_2010-2025_JMR_v01_M
+•	Democratic Republic of the Congo: https://microdata.worldbank.org/index.php/catalog/study/COD_2010-2025_JMR_v01_M
+•	Ethiopia: https://microdata.worldbank.org/index.php/catalog/study/ETH_2010-2025_JMR_v01_M
+•	Guatemala: https://microdata.worldbank.org/index.php/catalog/study/GTM_2010-2025_JMR_v01_M
+•	Haiti: https://microdata.worldbank.org/index.php/catalog/study/HTI_2010-2025_JMR_v01_M
+•	Kenya: https://microdata.worldbank.org/index.php/catalog/study/KEN_2010-2025_JMR_v01_M
+•	Madagascar: https://microdata.worldbank.org/index.php/catalog/study/MDG_2010-2025_JMR_v01_M
+•	Mali: https://microdata.worldbank.org/index.php/catalog/study/MLI_2010-2025_JMR_v01_M
+•	Mozambique: https://microdata.worldbank.org/index.php/catalog/study/MOZ_2010-2025_JMR_v01_M
+•	Malawi: https://microdata.worldbank.org/index.php/catalog/study/MWI_2010-2025_JMR_v01_M
+•	Niger: https://microdata.worldbank.org/index.php/catalog/study/NER_2010-2025_JMR_v01_M
+•	Nigeria: https://microdata.worldbank.org/index.php/catalog/study/NGA_2010-2025_JMR_v01_M
+•	Sudan: https://microdata.worldbank.org/index.php/catalog/study/SDN_2010-2025_JMR_v01_M
+•	Somalia: https://microdata.worldbank.org/index.php/catalog/study/SOM_2010-2025_JMR_v01_M
+•	South Sudan: https://microdata.worldbank.org/index.php/catalog/study/SSD_2010-2025_JMR_v01_M
+•	Chad: https://microdata.worldbank.org/index.php/catalog/study/TCD_2010-2025_JMR_v01_M
+•	Uganda: https://microdata.worldbank.org/index.php/catalog/study/UGA_2010-2025_JMR_v01_M
+•	Yemen: https://microdata.worldbank.org/index.php/catalog/study/YEM_2010-2025_JMR_v01_M
+•	Burundi: https://microdata.worldbank.org/index.php/catalog/study/BDI_2010-2025_JMR_v01_M
+•	Central African Republic: https://microdata.worldbank.org/index.php/catalog/study/CAF_2010-2025_JMR_v01_M
+•	Ghana: https://microdata.worldbank.org/index.php/catalog/study/GHA_2010-2025_JMR_v01_M
+•	Gambia: https://microdata.worldbank.org/index.php/catalog/study/GMB_2010-2025_JMR_v01_M
+•	Lebanon: https://microdata.worldbank.org/index.php/catalog/study/LBN_2010-2025_JMR_v01_M
+•	Liberia: https://microdata.worldbank.org/index.php/catalog/study/LBR_2010-2025_JMR_v01_M
+•	Lesotho: https://microdata.worldbank.org/index.php/catalog/study/LSO_2010-2025_JMR_v01_M
+•	Mauritania: https://microdata.worldbank.org/index.php/catalog/study/MRT_2010-2025_JMR_v01_M
+•	Senegal: https://microdata.worldbank.org/index.php/catalog/study/SEN_2010-2025_JMR_v01_M
+•	Sierra Leone: https://microdata.worldbank.org/index.php/catalog/study/SLE_2010-2025_JMR_v01_M
+•	Eswatini: https://microdata.worldbank.org/index.php/catalog/study/SWZ_2010-2025_JMR_v01_M",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+8705,,,,BDI_2010-2025_JMR_v01_M,Joint Food Security Monitor,"Burundi, 119 areas, 2009-01-01 - 2026-11-01, version 2026-12-14",Joint Monitoring Report (JMR) data,,,,,,,,"For details on the terms and conditions for usage of the data, please refer to the Terms and Conditions when accessing the microdata.","[{'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0728', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}, {'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0828', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}]",,,"[{'name': 'Data Help Desk', 'affiliation': 'World Bank, Development Data Group', 'email': 'https://datahelpdesk.worldbank.org/'}]",,,,Ongoing food security assessment in Burundi,"The Joint Food Security Monitor country pages provide live datasets compiled and updated monthly by the World Bank–led Joint Monitoring Report (JMR) team. These datasets draw on publicly available food-security-related data and statistical modeling techniques.
+
+Each dataset provides a combination of raw data, transformed indicators, binary alerts, and population exposure estimates. The alerts are raised using the transformed indicator data at thresholds that best anticipate historical food insecurity escalations. The alert levels are categorized as Typical (no alert), Heightened, or Critical risks of escalation. The population estimates are generated using regression techniques.
+
+The datasets are continually updated and refined as new data become available.
+
+The following country pages are part of this series:
+
+•	World: https://microdata.worldbank.org/index.php/catalog/study/WLD_2010-2025_JMR_v01_M
+•	Afghanistan: https://microdata.worldbank.org/index.php/catalog/study/AFG_2010-2025_JMR_v01_M
+•	Burkina Faso: https://microdata.worldbank.org/index.php/catalog/study/BFA_2010-2025_JMR_v01_M
+•	Cameroon: https://microdata.worldbank.org/index.php/catalog/study/CMR_2010-2025_JMR_v01_M
+•	Democratic Republic of the Congo: https://microdata.worldbank.org/index.php/catalog/study/COD_2010-2025_JMR_v01_M
+•	Ethiopia: https://microdata.worldbank.org/index.php/catalog/study/ETH_2010-2025_JMR_v01_M
+•	Guatemala: https://microdata.worldbank.org/index.php/catalog/study/GTM_2010-2025_JMR_v01_M
+•	Haiti: https://microdata.worldbank.org/index.php/catalog/study/HTI_2010-2025_JMR_v01_M
+•	Kenya: https://microdata.worldbank.org/index.php/catalog/study/KEN_2010-2025_JMR_v01_M
+•	Madagascar: https://microdata.worldbank.org/index.php/catalog/study/MDG_2010-2025_JMR_v01_M
+•	Mali: https://microdata.worldbank.org/index.php/catalog/study/MLI_2010-2025_JMR_v01_M
+•	Mozambique: https://microdata.worldbank.org/index.php/catalog/study/MOZ_2010-2025_JMR_v01_M
+•	Malawi: https://microdata.worldbank.org/index.php/catalog/study/MWI_2010-2025_JMR_v01_M
+•	Niger: https://microdata.worldbank.org/index.php/catalog/study/NER_2010-2025_JMR_v01_M
+•	Nigeria: https://microdata.worldbank.org/index.php/catalog/study/NGA_2010-2025_JMR_v01_M
+•	Sudan: https://microdata.worldbank.org/index.php/catalog/study/SDN_2010-2025_JMR_v01_M
+•	Somalia: https://microdata.worldbank.org/index.php/catalog/study/SOM_2010-2025_JMR_v01_M
+•	South Sudan: https://microdata.worldbank.org/index.php/catalog/study/SSD_2010-2025_JMR_v01_M
+•	Chad: https://microdata.worldbank.org/index.php/catalog/study/TCD_2010-2025_JMR_v01_M
+•	Uganda: https://microdata.worldbank.org/index.php/catalog/study/UGA_2010-2025_JMR_v01_M
+•	Yemen: https://microdata.worldbank.org/index.php/catalog/study/YEM_2010-2025_JMR_v01_M
+•	Burundi: https://microdata.worldbank.org/index.php/catalog/study/BDI_2010-2025_JMR_v01_M
+•	Central African Republic: https://microdata.worldbank.org/index.php/catalog/study/CAF_2010-2025_JMR_v01_M
+•	Ghana: https://microdata.worldbank.org/index.php/catalog/study/GHA_2010-2025_JMR_v01_M
+•	Gambia: https://microdata.worldbank.org/index.php/catalog/study/GMB_2010-2025_JMR_v01_M
+•	Lebanon: https://microdata.worldbank.org/index.php/catalog/study/LBN_2010-2025_JMR_v01_M
+•	Liberia: https://microdata.worldbank.org/index.php/catalog/study/LBR_2010-2025_JMR_v01_M
+•	Lesotho: https://microdata.worldbank.org/index.php/catalog/study/LSO_2010-2025_JMR_v01_M
+•	Mauritania: https://microdata.worldbank.org/index.php/catalog/study/MRT_2010-2025_JMR_v01_M
+•	Senegal: https://microdata.worldbank.org/index.php/catalog/study/SEN_2010-2025_JMR_v01_M
+•	Sierra Leone: https://microdata.worldbank.org/index.php/catalog/study/SLE_2010-2025_JMR_v01_M
+•	Eswatini: https://microdata.worldbank.org/index.php/catalog/study/SWZ_2010-2025_JMR_v01_M",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+8706,,,,CAF_2010-2025_JMR_v01_M,Joint Food Security Monitor,"Central African Republic, 72 areas, 2009-01-01 - 2026-11-01, version 2026-12-14",Joint Monitoring Report (JMR) data,,,,,,,,"For details on the terms and conditions for usage of the data, please refer to the Terms and Conditions when accessing the microdata.","[{'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0728', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}, {'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0828', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}]",,,"[{'name': 'Data Help Desk', 'affiliation': 'World Bank, Development Data Group', 'email': 'https://datahelpdesk.worldbank.org/'}]",,,,Ongoing food security assessment in Central African Republic,"The Joint Food Security Monitor country pages provide live datasets compiled and updated monthly by the World Bank–led Joint Monitoring Report (JMR) team. These datasets draw on publicly available food-security-related data and statistical modeling techniques.
+
+Each dataset provides a combination of raw data, transformed indicators, binary alerts, and population exposure estimates. The alerts are raised using the transformed indicator data at thresholds that best anticipate historical food insecurity escalations. The alert levels are categorized as Typical (no alert), Heightened, or Critical risks of escalation. The population estimates are generated using regression techniques.
+
+The datasets are continually updated and refined as new data become available.
+
+The following country pages are part of this series:
+
+•	World: https://microdata.worldbank.org/index.php/catalog/study/WLD_2010-2025_JMR_v01_M
+•	Afghanistan: https://microdata.worldbank.org/index.php/catalog/study/AFG_2010-2025_JMR_v01_M
+•	Burkina Faso: https://microdata.worldbank.org/index.php/catalog/study/BFA_2010-2025_JMR_v01_M
+•	Cameroon: https://microdata.worldbank.org/index.php/catalog/study/CMR_2010-2025_JMR_v01_M
+•	Democratic Republic of the Congo: https://microdata.worldbank.org/index.php/catalog/study/COD_2010-2025_JMR_v01_M
+•	Ethiopia: https://microdata.worldbank.org/index.php/catalog/study/ETH_2010-2025_JMR_v01_M
+•	Guatemala: https://microdata.worldbank.org/index.php/catalog/study/GTM_2010-2025_JMR_v01_M
+•	Haiti: https://microdata.worldbank.org/index.php/catalog/study/HTI_2010-2025_JMR_v01_M
+•	Kenya: https://microdata.worldbank.org/index.php/catalog/study/KEN_2010-2025_JMR_v01_M
+•	Madagascar: https://microdata.worldbank.org/index.php/catalog/study/MDG_2010-2025_JMR_v01_M
+•	Mali: https://microdata.worldbank.org/index.php/catalog/study/MLI_2010-2025_JMR_v01_M
+•	Mozambique: https://microdata.worldbank.org/index.php/catalog/study/MOZ_2010-2025_JMR_v01_M
+•	Malawi: https://microdata.worldbank.org/index.php/catalog/study/MWI_2010-2025_JMR_v01_M
+•	Niger: https://microdata.worldbank.org/index.php/catalog/study/NER_2010-2025_JMR_v01_M
+•	Nigeria: https://microdata.worldbank.org/index.php/catalog/study/NGA_2010-2025_JMR_v01_M
+•	Sudan: https://microdata.worldbank.org/index.php/catalog/study/SDN_2010-2025_JMR_v01_M
+•	Somalia: https://microdata.worldbank.org/index.php/catalog/study/SOM_2010-2025_JMR_v01_M
+•	South Sudan: https://microdata.worldbank.org/index.php/catalog/study/SSD_2010-2025_JMR_v01_M
+•	Chad: https://microdata.worldbank.org/index.php/catalog/study/TCD_2010-2025_JMR_v01_M
+•	Uganda: https://microdata.worldbank.org/index.php/catalog/study/UGA_2010-2025_JMR_v01_M
+•	Yemen: https://microdata.worldbank.org/index.php/catalog/study/YEM_2010-2025_JMR_v01_M
+•	Burundi: https://microdata.worldbank.org/index.php/catalog/study/BDI_2010-2025_JMR_v01_M
+•	Central African Republic: https://microdata.worldbank.org/index.php/catalog/study/CAF_2010-2025_JMR_v01_M
+•	Ghana: https://microdata.worldbank.org/index.php/catalog/study/GHA_2010-2025_JMR_v01_M
+•	Gambia: https://microdata.worldbank.org/index.php/catalog/study/GMB_2010-2025_JMR_v01_M
+•	Lebanon: https://microdata.worldbank.org/index.php/catalog/study/LBN_2010-2025_JMR_v01_M
+•	Liberia: https://microdata.worldbank.org/index.php/catalog/study/LBR_2010-2025_JMR_v01_M
+•	Lesotho: https://microdata.worldbank.org/index.php/catalog/study/LSO_2010-2025_JMR_v01_M
+•	Mauritania: https://microdata.worldbank.org/index.php/catalog/study/MRT_2010-2025_JMR_v01_M
+•	Senegal: https://microdata.worldbank.org/index.php/catalog/study/SEN_2010-2025_JMR_v01_M
+•	Sierra Leone: https://microdata.worldbank.org/index.php/catalog/study/SLE_2010-2025_JMR_v01_M
+•	Eswatini: https://microdata.worldbank.org/index.php/catalog/study/SWZ_2010-2025_JMR_v01_M",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+8707,,,,GHA_2010-2025_JMR_v01_M,Joint Food Security Monitor,"Ghana, 260 areas, 2009-01-01 - 2026-11-01, version 2026-12-14",Joint Monitoring Report (JMR) data,,,,,,,,"For details on the terms and conditions for usage of the data, please refer to the Terms and Conditions when accessing the microdata.","[{'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0728', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}, {'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0828', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}]",,,"[{'name': 'Data Help Desk', 'affiliation': 'World Bank, Development Data Group', 'email': 'https://datahelpdesk.worldbank.org/'}]",,,,Ongoing food security assessment in Ghana,"The Joint Food Security Monitor country pages provide live datasets compiled and updated monthly by the World Bank–led Joint Monitoring Report (JMR) team. These datasets draw on publicly available food-security-related data and statistical modeling techniques.
+
+Each dataset provides a combination of raw data, transformed indicators, binary alerts, and population exposure estimates. The alerts are raised using the transformed indicator data at thresholds that best anticipate historical food insecurity escalations. The alert levels are categorized as Typical (no alert), Heightened, or Critical risks of escalation. The population estimates are generated using regression techniques.
+
+The datasets are continually updated and refined as new data become available.
+
+The following country pages are part of this series:
+
+•	World: https://microdata.worldbank.org/index.php/catalog/study/WLD_2010-2025_JMR_v01_M
+•	Afghanistan: https://microdata.worldbank.org/index.php/catalog/study/AFG_2010-2025_JMR_v01_M
+•	Burkina Faso: https://microdata.worldbank.org/index.php/catalog/study/BFA_2010-2025_JMR_v01_M
+•	Cameroon: https://microdata.worldbank.org/index.php/catalog/study/CMR_2010-2025_JMR_v01_M
+•	Democratic Republic of the Congo: https://microdata.worldbank.org/index.php/catalog/study/COD_2010-2025_JMR_v01_M
+•	Ethiopia: https://microdata.worldbank.org/index.php/catalog/study/ETH_2010-2025_JMR_v01_M
+•	Guatemala: https://microdata.worldbank.org/index.php/catalog/study/GTM_2010-2025_JMR_v01_M
+•	Haiti: https://microdata.worldbank.org/index.php/catalog/study/HTI_2010-2025_JMR_v01_M
+•	Kenya: https://microdata.worldbank.org/index.php/catalog/study/KEN_2010-2025_JMR_v01_M
+•	Madagascar: https://microdata.worldbank.org/index.php/catalog/study/MDG_2010-2025_JMR_v01_M
+•	Mali: https://microdata.worldbank.org/index.php/catalog/study/MLI_2010-2025_JMR_v01_M
+•	Mozambique: https://microdata.worldbank.org/index.php/catalog/study/MOZ_2010-2025_JMR_v01_M
+•	Malawi: https://microdata.worldbank.org/index.php/catalog/study/MWI_2010-2025_JMR_v01_M
+•	Niger: https://microdata.worldbank.org/index.php/catalog/study/NER_2010-2025_JMR_v01_M
+•	Nigeria: https://microdata.worldbank.org/index.php/catalog/study/NGA_2010-2025_JMR_v01_M
+•	Sudan: https://microdata.worldbank.org/index.php/catalog/study/SDN_2010-2025_JMR_v01_M
+•	Somalia: https://microdata.worldbank.org/index.php/catalog/study/SOM_2010-2025_JMR_v01_M
+•	South Sudan: https://microdata.worldbank.org/index.php/catalog/study/SSD_2010-2025_JMR_v01_M
+•	Chad: https://microdata.worldbank.org/index.php/catalog/study/TCD_2010-2025_JMR_v01_M
+•	Uganda: https://microdata.worldbank.org/index.php/catalog/study/UGA_2010-2025_JMR_v01_M
+•	Yemen: https://microdata.worldbank.org/index.php/catalog/study/YEM_2010-2025_JMR_v01_M
+•	Burundi: https://microdata.worldbank.org/index.php/catalog/study/BDI_2010-2025_JMR_v01_M
+•	Central African Republic: https://microdata.worldbank.org/index.php/catalog/study/CAF_2010-2025_JMR_v01_M
+•	Ghana: https://microdata.worldbank.org/index.php/catalog/study/GHA_2010-2025_JMR_v01_M
+•	Gambia: https://microdata.worldbank.org/index.php/catalog/study/GMB_2010-2025_JMR_v01_M
+•	Lebanon: https://microdata.worldbank.org/index.php/catalog/study/LBN_2010-2025_JMR_v01_M
+•	Liberia: https://microdata.worldbank.org/index.php/catalog/study/LBR_2010-2025_JMR_v01_M
+•	Lesotho: https://microdata.worldbank.org/index.php/catalog/study/LSO_2010-2025_JMR_v01_M
+•	Mauritania: https://microdata.worldbank.org/index.php/catalog/study/MRT_2010-2025_JMR_v01_M
+•	Senegal: https://microdata.worldbank.org/index.php/catalog/study/SEN_2010-2025_JMR_v01_M
+•	Sierra Leone: https://microdata.worldbank.org/index.php/catalog/study/SLE_2010-2025_JMR_v01_M
+•	Eswatini: https://microdata.worldbank.org/index.php/catalog/study/SWZ_2010-2025_JMR_v01_M",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+8708,,,,GMB_2010-2025_JMR_v01_M,Joint Food Security Monitor,"Gambia, 49 areas, 2009-01-01 - 2026-11-01, version 2026-12-14",Joint Monitoring Report (JMR) data,,,,,,,,"For details on the terms and conditions for usage of the data, please refer to the Terms and Conditions when accessing the microdata.","[{'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0728', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}, {'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0828', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}]",,,"[{'name': 'Data Help Desk', 'affiliation': 'World Bank, Development Data Group', 'email': 'https://datahelpdesk.worldbank.org/'}]",,,,Ongoing food security assessment in Gambia,"The Joint Food Security Monitor country pages provide live datasets compiled and updated monthly by the World Bank–led Joint Monitoring Report (JMR) team. These datasets draw on publicly available food-security-related data and statistical modeling techniques.
+
+Each dataset provides a combination of raw data, transformed indicators, binary alerts, and population exposure estimates. The alerts are raised using the transformed indicator data at thresholds that best anticipate historical food insecurity escalations. The alert levels are categorized as Typical (no alert), Heightened, or Critical risks of escalation. The population estimates are generated using regression techniques.
+
+The datasets are continually updated and refined as new data become available.
+
+The following country pages are part of this series:
+
+•	World: https://microdata.worldbank.org/index.php/catalog/study/WLD_2010-2025_JMR_v01_M
+•	Afghanistan: https://microdata.worldbank.org/index.php/catalog/study/AFG_2010-2025_JMR_v01_M
+•	Burkina Faso: https://microdata.worldbank.org/index.php/catalog/study/BFA_2010-2025_JMR_v01_M
+•	Cameroon: https://microdata.worldbank.org/index.php/catalog/study/CMR_2010-2025_JMR_v01_M
+•	Democratic Republic of the Congo: https://microdata.worldbank.org/index.php/catalog/study/COD_2010-2025_JMR_v01_M
+•	Ethiopia: https://microdata.worldbank.org/index.php/catalog/study/ETH_2010-2025_JMR_v01_M
+•	Guatemala: https://microdata.worldbank.org/index.php/catalog/study/GTM_2010-2025_JMR_v01_M
+•	Haiti: https://microdata.worldbank.org/index.php/catalog/study/HTI_2010-2025_JMR_v01_M
+•	Kenya: https://microdata.worldbank.org/index.php/catalog/study/KEN_2010-2025_JMR_v01_M
+•	Madagascar: https://microdata.worldbank.org/index.php/catalog/study/MDG_2010-2025_JMR_v01_M
+•	Mali: https://microdata.worldbank.org/index.php/catalog/study/MLI_2010-2025_JMR_v01_M
+•	Mozambique: https://microdata.worldbank.org/index.php/catalog/study/MOZ_2010-2025_JMR_v01_M
+•	Malawi: https://microdata.worldbank.org/index.php/catalog/study/MWI_2010-2025_JMR_v01_M
+•	Niger: https://microdata.worldbank.org/index.php/catalog/study/NER_2010-2025_JMR_v01_M
+•	Nigeria: https://microdata.worldbank.org/index.php/catalog/study/NGA_2010-2025_JMR_v01_M
+•	Sudan: https://microdata.worldbank.org/index.php/catalog/study/SDN_2010-2025_JMR_v01_M
+•	Somalia: https://microdata.worldbank.org/index.php/catalog/study/SOM_2010-2025_JMR_v01_M
+•	South Sudan: https://microdata.worldbank.org/index.php/catalog/study/SSD_2010-2025_JMR_v01_M
+•	Chad: https://microdata.worldbank.org/index.php/catalog/study/TCD_2010-2025_JMR_v01_M
+•	Uganda: https://microdata.worldbank.org/index.php/catalog/study/UGA_2010-2025_JMR_v01_M
+•	Yemen: https://microdata.worldbank.org/index.php/catalog/study/YEM_2010-2025_JMR_v01_M
+•	Burundi: https://microdata.worldbank.org/index.php/catalog/study/BDI_2010-2025_JMR_v01_M
+•	Central African Republic: https://microdata.worldbank.org/index.php/catalog/study/CAF_2010-2025_JMR_v01_M
+•	Ghana: https://microdata.worldbank.org/index.php/catalog/study/GHA_2010-2025_JMR_v01_M
+•	Gambia: https://microdata.worldbank.org/index.php/catalog/study/GMB_2010-2025_JMR_v01_M
+•	Lebanon: https://microdata.worldbank.org/index.php/catalog/study/LBN_2010-2025_JMR_v01_M
+•	Liberia: https://microdata.worldbank.org/index.php/catalog/study/LBR_2010-2025_JMR_v01_M
+•	Lesotho: https://microdata.worldbank.org/index.php/catalog/study/LSO_2010-2025_JMR_v01_M
+•	Mauritania: https://microdata.worldbank.org/index.php/catalog/study/MRT_2010-2025_JMR_v01_M
+•	Senegal: https://microdata.worldbank.org/index.php/catalog/study/SEN_2010-2025_JMR_v01_M
+•	Sierra Leone: https://microdata.worldbank.org/index.php/catalog/study/SLE_2010-2025_JMR_v01_M
+•	Eswatini: https://microdata.worldbank.org/index.php/catalog/study/SWZ_2010-2025_JMR_v01_M",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+8709,,,,LBN_2010-2025_JMR_v01_M,Joint Food Security Monitor,"Lebanon, 26 areas, 2009-01-01 - 2026-11-01, version 2026-12-14",Joint Monitoring Report (JMR) data,,,,,,,,"For details on the terms and conditions for usage of the data, please refer to the Terms and Conditions when accessing the microdata.","[{'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0728', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}, {'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0828', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}]",,,"[{'name': 'Data Help Desk', 'affiliation': 'World Bank, Development Data Group', 'email': 'https://datahelpdesk.worldbank.org/'}]",,,,Ongoing food security assessment in Lebanon,"The Joint Food Security Monitor country pages provide live datasets compiled and updated monthly by the World Bank–led Joint Monitoring Report (JMR) team. These datasets draw on publicly available food-security-related data and statistical modeling techniques.
+
+Each dataset provides a combination of raw data, transformed indicators, binary alerts, and population exposure estimates. The alerts are raised using the transformed indicator data at thresholds that best anticipate historical food insecurity escalations. The alert levels are categorized as Typical (no alert), Heightened, or Critical risks of escalation. The population estimates are generated using regression techniques.
+
+The datasets are continually updated and refined as new data become available.
+
+The following country pages are part of this series:
+
+•	World: https://microdata.worldbank.org/index.php/catalog/study/WLD_2010-2025_JMR_v01_M
+•	Afghanistan: https://microdata.worldbank.org/index.php/catalog/study/AFG_2010-2025_JMR_v01_M
+•	Burkina Faso: https://microdata.worldbank.org/index.php/catalog/study/BFA_2010-2025_JMR_v01_M
+•	Cameroon: https://microdata.worldbank.org/index.php/catalog/study/CMR_2010-2025_JMR_v01_M
+•	Democratic Republic of the Congo: https://microdata.worldbank.org/index.php/catalog/study/COD_2010-2025_JMR_v01_M
+•	Ethiopia: https://microdata.worldbank.org/index.php/catalog/study/ETH_2010-2025_JMR_v01_M
+•	Guatemala: https://microdata.worldbank.org/index.php/catalog/study/GTM_2010-2025_JMR_v01_M
+•	Haiti: https://microdata.worldbank.org/index.php/catalog/study/HTI_2010-2025_JMR_v01_M
+•	Kenya: https://microdata.worldbank.org/index.php/catalog/study/KEN_2010-2025_JMR_v01_M
+•	Madagascar: https://microdata.worldbank.org/index.php/catalog/study/MDG_2010-2025_JMR_v01_M
+•	Mali: https://microdata.worldbank.org/index.php/catalog/study/MLI_2010-2025_JMR_v01_M
+•	Mozambique: https://microdata.worldbank.org/index.php/catalog/study/MOZ_2010-2025_JMR_v01_M
+•	Malawi: https://microdata.worldbank.org/index.php/catalog/study/MWI_2010-2025_JMR_v01_M
+•	Niger: https://microdata.worldbank.org/index.php/catalog/study/NER_2010-2025_JMR_v01_M
+•	Nigeria: https://microdata.worldbank.org/index.php/catalog/study/NGA_2010-2025_JMR_v01_M
+•	Sudan: https://microdata.worldbank.org/index.php/catalog/study/SDN_2010-2025_JMR_v01_M
+•	Somalia: https://microdata.worldbank.org/index.php/catalog/study/SOM_2010-2025_JMR_v01_M
+•	South Sudan: https://microdata.worldbank.org/index.php/catalog/study/SSD_2010-2025_JMR_v01_M
+•	Chad: https://microdata.worldbank.org/index.php/catalog/study/TCD_2010-2025_JMR_v01_M
+•	Uganda: https://microdata.worldbank.org/index.php/catalog/study/UGA_2010-2025_JMR_v01_M
+•	Yemen: https://microdata.worldbank.org/index.php/catalog/study/YEM_2010-2025_JMR_v01_M
+•	Burundi: https://microdata.worldbank.org/index.php/catalog/study/BDI_2010-2025_JMR_v01_M
+•	Central African Republic: https://microdata.worldbank.org/index.php/catalog/study/CAF_2010-2025_JMR_v01_M
+•	Ghana: https://microdata.worldbank.org/index.php/catalog/study/GHA_2010-2025_JMR_v01_M
+•	Gambia: https://microdata.worldbank.org/index.php/catalog/study/GMB_2010-2025_JMR_v01_M
+•	Lebanon: https://microdata.worldbank.org/index.php/catalog/study/LBN_2010-2025_JMR_v01_M
+•	Liberia: https://microdata.worldbank.org/index.php/catalog/study/LBR_2010-2025_JMR_v01_M
+•	Lesotho: https://microdata.worldbank.org/index.php/catalog/study/LSO_2010-2025_JMR_v01_M
+•	Mauritania: https://microdata.worldbank.org/index.php/catalog/study/MRT_2010-2025_JMR_v01_M
+•	Senegal: https://microdata.worldbank.org/index.php/catalog/study/SEN_2010-2025_JMR_v01_M
+•	Sierra Leone: https://microdata.worldbank.org/index.php/catalog/study/SLE_2010-2025_JMR_v01_M
+•	Eswatini: https://microdata.worldbank.org/index.php/catalog/study/SWZ_2010-2025_JMR_v01_M",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+8710,,,,LBR_2010-2025_JMR_v01_M,Joint Food Security Monitor,"Liberia, 136 areas, 2009-01-01 - 2026-11-01, version 2026-12-14",Joint Monitoring Report (JMR) data,,,,,,,,"For details on the terms and conditions for usage of the data, please refer to the Terms and Conditions when accessing the microdata.","[{'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0728', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}, {'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0828', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}]",,,"[{'name': 'Data Help Desk', 'affiliation': 'World Bank, Development Data Group', 'email': 'https://datahelpdesk.worldbank.org/'}]",,,,Ongoing food security assessment in Liberia,"The Joint Food Security Monitor country pages provide live datasets compiled and updated monthly by the World Bank–led Joint Monitoring Report (JMR) team. These datasets draw on publicly available food-security-related data and statistical modeling techniques.
+
+Each dataset provides a combination of raw data, transformed indicators, binary alerts, and population exposure estimates. The alerts are raised using the transformed indicator data at thresholds that best anticipate historical food insecurity escalations. The alert levels are categorized as Typical (no alert), Heightened, or Critical risks of escalation. The population estimates are generated using regression techniques.
+
+The datasets are continually updated and refined as new data become available.
+
+The following country pages are part of this series:
+
+•	World: https://microdata.worldbank.org/index.php/catalog/study/WLD_2010-2025_JMR_v01_M
+•	Afghanistan: https://microdata.worldbank.org/index.php/catalog/study/AFG_2010-2025_JMR_v01_M
+•	Burkina Faso: https://microdata.worldbank.org/index.php/catalog/study/BFA_2010-2025_JMR_v01_M
+•	Cameroon: https://microdata.worldbank.org/index.php/catalog/study/CMR_2010-2025_JMR_v01_M
+•	Democratic Republic of the Congo: https://microdata.worldbank.org/index.php/catalog/study/COD_2010-2025_JMR_v01_M
+•	Ethiopia: https://microdata.worldbank.org/index.php/catalog/study/ETH_2010-2025_JMR_v01_M
+•	Guatemala: https://microdata.worldbank.org/index.php/catalog/study/GTM_2010-2025_JMR_v01_M
+•	Haiti: https://microdata.worldbank.org/index.php/catalog/study/HTI_2010-2025_JMR_v01_M
+•	Kenya: https://microdata.worldbank.org/index.php/catalog/study/KEN_2010-2025_JMR_v01_M
+•	Madagascar: https://microdata.worldbank.org/index.php/catalog/study/MDG_2010-2025_JMR_v01_M
+•	Mali: https://microdata.worldbank.org/index.php/catalog/study/MLI_2010-2025_JMR_v01_M
+•	Mozambique: https://microdata.worldbank.org/index.php/catalog/study/MOZ_2010-2025_JMR_v01_M
+•	Malawi: https://microdata.worldbank.org/index.php/catalog/study/MWI_2010-2025_JMR_v01_M
+•	Niger: https://microdata.worldbank.org/index.php/catalog/study/NER_2010-2025_JMR_v01_M
+•	Nigeria: https://microdata.worldbank.org/index.php/catalog/study/NGA_2010-2025_JMR_v01_M
+•	Sudan: https://microdata.worldbank.org/index.php/catalog/study/SDN_2010-2025_JMR_v01_M
+•	Somalia: https://microdata.worldbank.org/index.php/catalog/study/SOM_2010-2025_JMR_v01_M
+•	South Sudan: https://microdata.worldbank.org/index.php/catalog/study/SSD_2010-2025_JMR_v01_M
+•	Chad: https://microdata.worldbank.org/index.php/catalog/study/TCD_2010-2025_JMR_v01_M
+•	Uganda: https://microdata.worldbank.org/index.php/catalog/study/UGA_2010-2025_JMR_v01_M
+•	Yemen: https://microdata.worldbank.org/index.php/catalog/study/YEM_2010-2025_JMR_v01_M
+•	Burundi: https://microdata.worldbank.org/index.php/catalog/study/BDI_2010-2025_JMR_v01_M
+•	Central African Republic: https://microdata.worldbank.org/index.php/catalog/study/CAF_2010-2025_JMR_v01_M
+•	Ghana: https://microdata.worldbank.org/index.php/catalog/study/GHA_2010-2025_JMR_v01_M
+•	Gambia: https://microdata.worldbank.org/index.php/catalog/study/GMB_2010-2025_JMR_v01_M
+•	Lebanon: https://microdata.worldbank.org/index.php/catalog/study/LBN_2010-2025_JMR_v01_M
+•	Liberia: https://microdata.worldbank.org/index.php/catalog/study/LBR_2010-2025_JMR_v01_M
+•	Lesotho: https://microdata.worldbank.org/index.php/catalog/study/LSO_2010-2025_JMR_v01_M
+•	Mauritania: https://microdata.worldbank.org/index.php/catalog/study/MRT_2010-2025_JMR_v01_M
+•	Senegal: https://microdata.worldbank.org/index.php/catalog/study/SEN_2010-2025_JMR_v01_M
+•	Sierra Leone: https://microdata.worldbank.org/index.php/catalog/study/SLE_2010-2025_JMR_v01_M
+•	Eswatini: https://microdata.worldbank.org/index.php/catalog/study/SWZ_2010-2025_JMR_v01_M",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+8711,,,,LSO_2010-2025_JMR_v01_M,Joint Food Security Monitor,"Lesotho, 78 areas, 2009-01-01 - 2026-11-01, version 2026-12-14",Joint Monitoring Report (JMR) data,,,,,,,,"For details on the terms and conditions for usage of the data, please refer to the Terms and Conditions when accessing the microdata.","[{'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0728', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}, {'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0828', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}]",,,"[{'name': 'Data Help Desk', 'affiliation': 'World Bank, Development Data Group', 'email': 'https://datahelpdesk.worldbank.org/'}]",,,,Ongoing food security assessment in Lesotho,"The Joint Food Security Monitor country pages provide live datasets compiled and updated monthly by the World Bank–led Joint Monitoring Report (JMR) team. These datasets draw on publicly available food-security-related data and statistical modeling techniques.
+
+Each dataset provides a combination of raw data, transformed indicators, binary alerts, and population exposure estimates. The alerts are raised using the transformed indicator data at thresholds that best anticipate historical food insecurity escalations. The alert levels are categorized as Typical (no alert), Heightened, or Critical risks of escalation. The population estimates are generated using regression techniques.
+
+The datasets are continually updated and refined as new data become available.
+
+The following country pages are part of this series:
+
+•	World: https://microdata.worldbank.org/index.php/catalog/study/WLD_2010-2025_JMR_v01_M
+•	Afghanistan: https://microdata.worldbank.org/index.php/catalog/study/AFG_2010-2025_JMR_v01_M
+•	Burkina Faso: https://microdata.worldbank.org/index.php/catalog/study/BFA_2010-2025_JMR_v01_M
+•	Cameroon: https://microdata.worldbank.org/index.php/catalog/study/CMR_2010-2025_JMR_v01_M
+•	Democratic Republic of the Congo: https://microdata.worldbank.org/index.php/catalog/study/COD_2010-2025_JMR_v01_M
+•	Ethiopia: https://microdata.worldbank.org/index.php/catalog/study/ETH_2010-2025_JMR_v01_M
+•	Guatemala: https://microdata.worldbank.org/index.php/catalog/study/GTM_2010-2025_JMR_v01_M
+•	Haiti: https://microdata.worldbank.org/index.php/catalog/study/HTI_2010-2025_JMR_v01_M
+•	Kenya: https://microdata.worldbank.org/index.php/catalog/study/KEN_2010-2025_JMR_v01_M
+•	Madagascar: https://microdata.worldbank.org/index.php/catalog/study/MDG_2010-2025_JMR_v01_M
+•	Mali: https://microdata.worldbank.org/index.php/catalog/study/MLI_2010-2025_JMR_v01_M
+•	Mozambique: https://microdata.worldbank.org/index.php/catalog/study/MOZ_2010-2025_JMR_v01_M
+•	Malawi: https://microdata.worldbank.org/index.php/catalog/study/MWI_2010-2025_JMR_v01_M
+•	Niger: https://microdata.worldbank.org/index.php/catalog/study/NER_2010-2025_JMR_v01_M
+•	Nigeria: https://microdata.worldbank.org/index.php/catalog/study/NGA_2010-2025_JMR_v01_M
+•	Sudan: https://microdata.worldbank.org/index.php/catalog/study/SDN_2010-2025_JMR_v01_M
+•	Somalia: https://microdata.worldbank.org/index.php/catalog/study/SOM_2010-2025_JMR_v01_M
+•	South Sudan: https://microdata.worldbank.org/index.php/catalog/study/SSD_2010-2025_JMR_v01_M
+•	Chad: https://microdata.worldbank.org/index.php/catalog/study/TCD_2010-2025_JMR_v01_M
+•	Uganda: https://microdata.worldbank.org/index.php/catalog/study/UGA_2010-2025_JMR_v01_M
+•	Yemen: https://microdata.worldbank.org/index.php/catalog/study/YEM_2010-2025_JMR_v01_M
+•	Burundi: https://microdata.worldbank.org/index.php/catalog/study/BDI_2010-2025_JMR_v01_M
+•	Central African Republic: https://microdata.worldbank.org/index.php/catalog/study/CAF_2010-2025_JMR_v01_M
+•	Ghana: https://microdata.worldbank.org/index.php/catalog/study/GHA_2010-2025_JMR_v01_M
+•	Gambia: https://microdata.worldbank.org/index.php/catalog/study/GMB_2010-2025_JMR_v01_M
+•	Lebanon: https://microdata.worldbank.org/index.php/catalog/study/LBN_2010-2025_JMR_v01_M
+•	Liberia: https://microdata.worldbank.org/index.php/catalog/study/LBR_2010-2025_JMR_v01_M
+•	Lesotho: https://microdata.worldbank.org/index.php/catalog/study/LSO_2010-2025_JMR_v01_M
+•	Mauritania: https://microdata.worldbank.org/index.php/catalog/study/MRT_2010-2025_JMR_v01_M
+•	Senegal: https://microdata.worldbank.org/index.php/catalog/study/SEN_2010-2025_JMR_v01_M
+•	Sierra Leone: https://microdata.worldbank.org/index.php/catalog/study/SLE_2010-2025_JMR_v01_M
+•	Eswatini: https://microdata.worldbank.org/index.php/catalog/study/SWZ_2010-2025_JMR_v01_M",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+8712,,,,MRT_2010-2025_JMR_v01_M,Joint Food Security Monitor,"Mauritania, 63 areas, 2009-01-01 - 2026-11-01, version 2026-12-14",Joint Monitoring Report (JMR) data,,,,,,,,"For details on the terms and conditions for usage of the data, please refer to the Terms and Conditions when accessing the microdata.","[{'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0728', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}, {'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0828', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}]",,,"[{'name': 'Data Help Desk', 'affiliation': 'World Bank, Development Data Group', 'email': 'https://datahelpdesk.worldbank.org/'}]",,,,Ongoing food security assessment in Mauritania,"The Joint Food Security Monitor country pages provide live datasets compiled and updated monthly by the World Bank–led Joint Monitoring Report (JMR) team. These datasets draw on publicly available food-security-related data and statistical modeling techniques.
+
+Each dataset provides a combination of raw data, transformed indicators, binary alerts, and population exposure estimates. The alerts are raised using the transformed indicator data at thresholds that best anticipate historical food insecurity escalations. The alert levels are categorized as Typical (no alert), Heightened, or Critical risks of escalation. The population estimates are generated using regression techniques.
+
+The datasets are continually updated and refined as new data become available.
+
+The following country pages are part of this series:
+
+•	World: https://microdata.worldbank.org/index.php/catalog/study/WLD_2010-2025_JMR_v01_M
+•	Afghanistan: https://microdata.worldbank.org/index.php/catalog/study/AFG_2010-2025_JMR_v01_M
+•	Burkina Faso: https://microdata.worldbank.org/index.php/catalog/study/BFA_2010-2025_JMR_v01_M
+•	Cameroon: https://microdata.worldbank.org/index.php/catalog/study/CMR_2010-2025_JMR_v01_M
+•	Democratic Republic of the Congo: https://microdata.worldbank.org/index.php/catalog/study/COD_2010-2025_JMR_v01_M
+•	Ethiopia: https://microdata.worldbank.org/index.php/catalog/study/ETH_2010-2025_JMR_v01_M
+•	Guatemala: https://microdata.worldbank.org/index.php/catalog/study/GTM_2010-2025_JMR_v01_M
+•	Haiti: https://microdata.worldbank.org/index.php/catalog/study/HTI_2010-2025_JMR_v01_M
+•	Kenya: https://microdata.worldbank.org/index.php/catalog/study/KEN_2010-2025_JMR_v01_M
+•	Madagascar: https://microdata.worldbank.org/index.php/catalog/study/MDG_2010-2025_JMR_v01_M
+•	Mali: https://microdata.worldbank.org/index.php/catalog/study/MLI_2010-2025_JMR_v01_M
+•	Mozambique: https://microdata.worldbank.org/index.php/catalog/study/MOZ_2010-2025_JMR_v01_M
+•	Malawi: https://microdata.worldbank.org/index.php/catalog/study/MWI_2010-2025_JMR_v01_M
+•	Niger: https://microdata.worldbank.org/index.php/catalog/study/NER_2010-2025_JMR_v01_M
+•	Nigeria: https://microdata.worldbank.org/index.php/catalog/study/NGA_2010-2025_JMR_v01_M
+•	Sudan: https://microdata.worldbank.org/index.php/catalog/study/SDN_2010-2025_JMR_v01_M
+•	Somalia: https://microdata.worldbank.org/index.php/catalog/study/SOM_2010-2025_JMR_v01_M
+•	South Sudan: https://microdata.worldbank.org/index.php/catalog/study/SSD_2010-2025_JMR_v01_M
+•	Chad: https://microdata.worldbank.org/index.php/catalog/study/TCD_2010-2025_JMR_v01_M
+•	Uganda: https://microdata.worldbank.org/index.php/catalog/study/UGA_2010-2025_JMR_v01_M
+•	Yemen: https://microdata.worldbank.org/index.php/catalog/study/YEM_2010-2025_JMR_v01_M
+•	Burundi: https://microdata.worldbank.org/index.php/catalog/study/BDI_2010-2025_JMR_v01_M
+•	Central African Republic: https://microdata.worldbank.org/index.php/catalog/study/CAF_2010-2025_JMR_v01_M
+•	Ghana: https://microdata.worldbank.org/index.php/catalog/study/GHA_2010-2025_JMR_v01_M
+•	Gambia: https://microdata.worldbank.org/index.php/catalog/study/GMB_2010-2025_JMR_v01_M
+•	Lebanon: https://microdata.worldbank.org/index.php/catalog/study/LBN_2010-2025_JMR_v01_M
+•	Liberia: https://microdata.worldbank.org/index.php/catalog/study/LBR_2010-2025_JMR_v01_M
+•	Lesotho: https://microdata.worldbank.org/index.php/catalog/study/LSO_2010-2025_JMR_v01_M
+•	Mauritania: https://microdata.worldbank.org/index.php/catalog/study/MRT_2010-2025_JMR_v01_M
+•	Senegal: https://microdata.worldbank.org/index.php/catalog/study/SEN_2010-2025_JMR_v01_M
+•	Sierra Leone: https://microdata.worldbank.org/index.php/catalog/study/SLE_2010-2025_JMR_v01_M
+•	Eswatini: https://microdata.worldbank.org/index.php/catalog/study/SWZ_2010-2025_JMR_v01_M",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+8713,,,,SEN_2010-2025_JMR_v01_M,Joint Food Security Monitor,"Senegal, 46 areas, 2009-01-01 - 2026-11-01, version 2026-12-14",Joint Monitoring Report (JMR) data,,,,,,,,"For details on the terms and conditions for usage of the data, please refer to the Terms and Conditions when accessing the microdata.","[{'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0728', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}, {'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0828', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}]",,,"[{'name': 'Data Help Desk', 'affiliation': 'World Bank, Development Data Group', 'email': 'https://datahelpdesk.worldbank.org/'}]",,,,Ongoing food security assessment in Senegal,"The Joint Food Security Monitor country pages provide live datasets compiled and updated monthly by the World Bank–led Joint Monitoring Report (JMR) team. These datasets draw on publicly available food-security-related data and statistical modeling techniques.
+
+Each dataset provides a combination of raw data, transformed indicators, binary alerts, and population exposure estimates. The alerts are raised using the transformed indicator data at thresholds that best anticipate historical food insecurity escalations. The alert levels are categorized as Typical (no alert), Heightened, or Critical risks of escalation. The population estimates are generated using regression techniques.
+
+The datasets are continually updated and refined as new data become available.
+
+The following country pages are part of this series:
+
+•	World: https://microdata.worldbank.org/index.php/catalog/study/WLD_2010-2025_JMR_v01_M
+•	Afghanistan: https://microdata.worldbank.org/index.php/catalog/study/AFG_2010-2025_JMR_v01_M
+•	Burkina Faso: https://microdata.worldbank.org/index.php/catalog/study/BFA_2010-2025_JMR_v01_M
+•	Cameroon: https://microdata.worldbank.org/index.php/catalog/study/CMR_2010-2025_JMR_v01_M
+•	Democratic Republic of the Congo: https://microdata.worldbank.org/index.php/catalog/study/COD_2010-2025_JMR_v01_M
+•	Ethiopia: https://microdata.worldbank.org/index.php/catalog/study/ETH_2010-2025_JMR_v01_M
+•	Guatemala: https://microdata.worldbank.org/index.php/catalog/study/GTM_2010-2025_JMR_v01_M
+•	Haiti: https://microdata.worldbank.org/index.php/catalog/study/HTI_2010-2025_JMR_v01_M
+•	Kenya: https://microdata.worldbank.org/index.php/catalog/study/KEN_2010-2025_JMR_v01_M
+•	Madagascar: https://microdata.worldbank.org/index.php/catalog/study/MDG_2010-2025_JMR_v01_M
+•	Mali: https://microdata.worldbank.org/index.php/catalog/study/MLI_2010-2025_JMR_v01_M
+•	Mozambique: https://microdata.worldbank.org/index.php/catalog/study/MOZ_2010-2025_JMR_v01_M
+•	Malawi: https://microdata.worldbank.org/index.php/catalog/study/MWI_2010-2025_JMR_v01_M
+•	Niger: https://microdata.worldbank.org/index.php/catalog/study/NER_2010-2025_JMR_v01_M
+•	Nigeria: https://microdata.worldbank.org/index.php/catalog/study/NGA_2010-2025_JMR_v01_M
+•	Sudan: https://microdata.worldbank.org/index.php/catalog/study/SDN_2010-2025_JMR_v01_M
+•	Somalia: https://microdata.worldbank.org/index.php/catalog/study/SOM_2010-2025_JMR_v01_M
+•	South Sudan: https://microdata.worldbank.org/index.php/catalog/study/SSD_2010-2025_JMR_v01_M
+•	Chad: https://microdata.worldbank.org/index.php/catalog/study/TCD_2010-2025_JMR_v01_M
+•	Uganda: https://microdata.worldbank.org/index.php/catalog/study/UGA_2010-2025_JMR_v01_M
+•	Yemen: https://microdata.worldbank.org/index.php/catalog/study/YEM_2010-2025_JMR_v01_M
+•	Burundi: https://microdata.worldbank.org/index.php/catalog/study/BDI_2010-2025_JMR_v01_M
+•	Central African Republic: https://microdata.worldbank.org/index.php/catalog/study/CAF_2010-2025_JMR_v01_M
+•	Ghana: https://microdata.worldbank.org/index.php/catalog/study/GHA_2010-2025_JMR_v01_M
+•	Gambia: https://microdata.worldbank.org/index.php/catalog/study/GMB_2010-2025_JMR_v01_M
+•	Lebanon: https://microdata.worldbank.org/index.php/catalog/study/LBN_2010-2025_JMR_v01_M
+•	Liberia: https://microdata.worldbank.org/index.php/catalog/study/LBR_2010-2025_JMR_v01_M
+•	Lesotho: https://microdata.worldbank.org/index.php/catalog/study/LSO_2010-2025_JMR_v01_M
+•	Mauritania: https://microdata.worldbank.org/index.php/catalog/study/MRT_2010-2025_JMR_v01_M
+•	Senegal: https://microdata.worldbank.org/index.php/catalog/study/SEN_2010-2025_JMR_v01_M
+•	Sierra Leone: https://microdata.worldbank.org/index.php/catalog/study/SLE_2010-2025_JMR_v01_M
+•	Eswatini: https://microdata.worldbank.org/index.php/catalog/study/SWZ_2010-2025_JMR_v01_M",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+8714,,,,SLE_2010-2025_JMR_v01_M,Joint Food Security Monitor,"Sierra Leone, 16 areas, 2009-01-01 - 2026-11-01, version 2026-12-14",Joint Monitoring Report (JMR) data,,,,,,,,"For details on the terms and conditions for usage of the data, please refer to the Terms and Conditions when accessing the microdata.","[{'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0728', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}, {'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0828', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}]",,,"[{'name': 'Data Help Desk', 'affiliation': 'World Bank, Development Data Group', 'email': 'https://datahelpdesk.worldbank.org/'}]",,,,Ongoing food security assessment in Sierra Leone,"The Joint Food Security Monitor country pages provide live datasets compiled and updated monthly by the World Bank–led Joint Monitoring Report (JMR) team. These datasets draw on publicly available food-security-related data and statistical modeling techniques.
+
+Each dataset provides a combination of raw data, transformed indicators, binary alerts, and population exposure estimates. The alerts are raised using the transformed indicator data at thresholds that best anticipate historical food insecurity escalations. The alert levels are categorized as Typical (no alert), Heightened, or Critical risks of escalation. The population estimates are generated using regression techniques.
+
+The datasets are continually updated and refined as new data become available.
+
+The following country pages are part of this series:
+
+•	World: https://microdata.worldbank.org/index.php/catalog/study/WLD_2010-2025_JMR_v01_M
+•	Afghanistan: https://microdata.worldbank.org/index.php/catalog/study/AFG_2010-2025_JMR_v01_M
+•	Burkina Faso: https://microdata.worldbank.org/index.php/catalog/study/BFA_2010-2025_JMR_v01_M
+•	Cameroon: https://microdata.worldbank.org/index.php/catalog/study/CMR_2010-2025_JMR_v01_M
+•	Democratic Republic of the Congo: https://microdata.worldbank.org/index.php/catalog/study/COD_2010-2025_JMR_v01_M
+•	Ethiopia: https://microdata.worldbank.org/index.php/catalog/study/ETH_2010-2025_JMR_v01_M
+•	Guatemala: https://microdata.worldbank.org/index.php/catalog/study/GTM_2010-2025_JMR_v01_M
+•	Haiti: https://microdata.worldbank.org/index.php/catalog/study/HTI_2010-2025_JMR_v01_M
+•	Kenya: https://microdata.worldbank.org/index.php/catalog/study/KEN_2010-2025_JMR_v01_M
+•	Madagascar: https://microdata.worldbank.org/index.php/catalog/study/MDG_2010-2025_JMR_v01_M
+•	Mali: https://microdata.worldbank.org/index.php/catalog/study/MLI_2010-2025_JMR_v01_M
+•	Mozambique: https://microdata.worldbank.org/index.php/catalog/study/MOZ_2010-2025_JMR_v01_M
+•	Malawi: https://microdata.worldbank.org/index.php/catalog/study/MWI_2010-2025_JMR_v01_M
+•	Niger: https://microdata.worldbank.org/index.php/catalog/study/NER_2010-2025_JMR_v01_M
+•	Nigeria: https://microdata.worldbank.org/index.php/catalog/study/NGA_2010-2025_JMR_v01_M
+•	Sudan: https://microdata.worldbank.org/index.php/catalog/study/SDN_2010-2025_JMR_v01_M
+•	Somalia: https://microdata.worldbank.org/index.php/catalog/study/SOM_2010-2025_JMR_v01_M
+•	South Sudan: https://microdata.worldbank.org/index.php/catalog/study/SSD_2010-2025_JMR_v01_M
+•	Chad: https://microdata.worldbank.org/index.php/catalog/study/TCD_2010-2025_JMR_v01_M
+•	Uganda: https://microdata.worldbank.org/index.php/catalog/study/UGA_2010-2025_JMR_v01_M
+•	Yemen: https://microdata.worldbank.org/index.php/catalog/study/YEM_2010-2025_JMR_v01_M
+•	Burundi: https://microdata.worldbank.org/index.php/catalog/study/BDI_2010-2025_JMR_v01_M
+•	Central African Republic: https://microdata.worldbank.org/index.php/catalog/study/CAF_2010-2025_JMR_v01_M
+•	Ghana: https://microdata.worldbank.org/index.php/catalog/study/GHA_2010-2025_JMR_v01_M
+•	Gambia: https://microdata.worldbank.org/index.php/catalog/study/GMB_2010-2025_JMR_v01_M
+•	Lebanon: https://microdata.worldbank.org/index.php/catalog/study/LBN_2010-2025_JMR_v01_M
+•	Liberia: https://microdata.worldbank.org/index.php/catalog/study/LBR_2010-2025_JMR_v01_M
+•	Lesotho: https://microdata.worldbank.org/index.php/catalog/study/LSO_2010-2025_JMR_v01_M
+•	Mauritania: https://microdata.worldbank.org/index.php/catalog/study/MRT_2010-2025_JMR_v01_M
+•	Senegal: https://microdata.worldbank.org/index.php/catalog/study/SEN_2010-2025_JMR_v01_M
+•	Sierra Leone: https://microdata.worldbank.org/index.php/catalog/study/SLE_2010-2025_JMR_v01_M
+•	Eswatini: https://microdata.worldbank.org/index.php/catalog/study/SWZ_2010-2025_JMR_v01_M",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+8715,,,,SWZ_2010-2025_JMR_v01_M,Joint Food Security Monitor,"Eswatini, 55 areas, 2009-01-01 - 2026-11-01, version 2026-12-14",Joint Monitoring Report (JMR) data,,,,,,,,"For details on the terms and conditions for usage of the data, please refer to the Terms and Conditions when accessing the microdata.","[{'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0728', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}, {'name': ""World Bank's Food Systems 2030"", 'grant': 'TF0C0828', 'role': 'Support to methodological development. Support to data analytics. Data documentation and dissemination. Expansion of coverage and maintenance.'}]",,,"[{'name': 'Data Help Desk', 'affiliation': 'World Bank, Development Data Group', 'email': 'https://datahelpdesk.worldbank.org/'}]",,,,Ongoing food security assessment in Eswatini,"The Joint Food Security Monitor country pages provide live datasets compiled and updated monthly by the World Bank–led Joint Monitoring Report (JMR) team. These datasets draw on publicly available food-security-related data and statistical modeling techniques.
+
+Each dataset provides a combination of raw data, transformed indicators, binary alerts, and population exposure estimates. The alerts are raised using the transformed indicator data at thresholds that best anticipate historical food insecurity escalations. The alert levels are categorized as Typical (no alert), Heightened, or Critical risks of escalation. The population estimates are generated using regression techniques.
+
+The datasets are continually updated and refined as new data become available.
+
+The following country pages are part of this series:
+
+•	World: https://microdata.worldbank.org/index.php/catalog/study/WLD_2010-2025_JMR_v01_M
+•	Afghanistan: https://microdata.worldbank.org/index.php/catalog/study/AFG_2010-2025_JMR_v01_M
+•	Burkina Faso: https://microdata.worldbank.org/index.php/catalog/study/BFA_2010-2025_JMR_v01_M
+•	Cameroon: https://microdata.worldbank.org/index.php/catalog/study/CMR_2010-2025_JMR_v01_M
+•	Democratic Republic of the Congo: https://microdata.worldbank.org/index.php/catalog/study/COD_2010-2025_JMR_v01_M
+•	Ethiopia: https://microdata.worldbank.org/index.php/catalog/study/ETH_2010-2025_JMR_v01_M
+•	Guatemala: https://microdata.worldbank.org/index.php/catalog/study/GTM_2010-2025_JMR_v01_M
+•	Haiti: https://microdata.worldbank.org/index.php/catalog/study/HTI_2010-2025_JMR_v01_M
+•	Kenya: https://microdata.worldbank.org/index.php/catalog/study/KEN_2010-2025_JMR_v01_M
+•	Madagascar: https://microdata.worldbank.org/index.php/catalog/study/MDG_2010-2025_JMR_v01_M
+•	Mali: https://microdata.worldbank.org/index.php/catalog/study/MLI_2010-2025_JMR_v01_M
+•	Mozambique: https://microdata.worldbank.org/index.php/catalog/study/MOZ_2010-2025_JMR_v01_M
+•	Malawi: https://microdata.worldbank.org/index.php/catalog/study/MWI_2010-2025_JMR_v01_M
+•	Niger: https://microdata.worldbank.org/index.php/catalog/study/NER_2010-2025_JMR_v01_M
+•	Nigeria: https://microdata.worldbank.org/index.php/catalog/study/NGA_2010-2025_JMR_v01_M
+•	Sudan: https://microdata.worldbank.org/index.php/catalog/study/SDN_2010-2025_JMR_v01_M
+•	Somalia: https://microdata.worldbank.org/index.php/catalog/study/SOM_2010-2025_JMR_v01_M
+•	South Sudan: https://microdata.worldbank.org/index.php/catalog/study/SSD_2010-2025_JMR_v01_M
+•	Chad: https://microdata.worldbank.org/index.php/catalog/study/TCD_2010-2025_JMR_v01_M
+•	Uganda: https://microdata.worldbank.org/index.php/catalog/study/UGA_2010-2025_JMR_v01_M
+•	Yemen: https://microdata.worldbank.org/index.php/catalog/study/YEM_2010-2025_JMR_v01_M
+•	Burundi: https://microdata.worldbank.org/index.php/catalog/study/BDI_2010-2025_JMR_v01_M
+•	Central African Republic: https://microdata.worldbank.org/index.php/catalog/study/CAF_2010-2025_JMR_v01_M
+•	Ghana: https://microdata.worldbank.org/index.php/catalog/study/GHA_2010-2025_JMR_v01_M
+•	Gambia: https://microdata.worldbank.org/index.php/catalog/study/GMB_2010-2025_JMR_v01_M
+•	Lebanon: https://microdata.worldbank.org/index.php/catalog/study/LBN_2010-2025_JMR_v01_M
+•	Liberia: https://microdata.worldbank.org/index.php/catalog/study/LBR_2010-2025_JMR_v01_M
+•	Lesotho: https://microdata.worldbank.org/index.php/catalog/study/LSO_2010-2025_JMR_v01_M
+•	Mauritania: https://microdata.worldbank.org/index.php/catalog/study/MRT_2010-2025_JMR_v01_M
+•	Senegal: https://microdata.worldbank.org/index.php/catalog/study/SEN_2010-2025_JMR_v01_M
+•	Sierra Leone: https://microdata.worldbank.org/index.php/catalog/study/SLE_2010-2025_JMR_v01_M
+•	Eswatini: https://microdata.worldbank.org/index.php/catalog/study/SWZ_2010-2025_JMR_v01_M",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,2026-12-14,Joint Monitoring Report (JMR) team,"This version is based on the Joint Food Security Monitor of December 2026. Data cut-offs for the indicators are set to December 14, 2026. The data do generally not reflect the impact of events up to the cut-off date as there is varying delay with which official data is published. The IPC phase record that the alerts are calibrated against is rebuilt periodically, not with every version: it draws on two sources, the FEWS NET classifications of the June 2026 release of the World Bank Harmonized Sub-National Food Security dataset and the IPC analyses made available up to November 19, 2026. Joint Food Security Monitor data are not directly comparable across different versions. Indicators are selected based on data availability and may be revised to improve the performance in predicting food security deteriorations using calibration methods outlined by Penson et al. (2024). Consequently, alert thresholds are also re-evaluated based on the updated data and may change over time. Historical versions of Joint Food Security Monitor data are preserved for transparency and research purposes.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+8716,,,[{'tag': 'DOI'}],PNG_2024_ENB_v01_M,East New Britain Teacher and Student Learning Survey 2024,,ENB 2024,,,,,[{'name': 'World Bank'}],,,,"[{'name': 'Australia’s Department of Foreign Affairs and Trade (DFAT), via the Papua New Guinea and Pacific Islands Umbrella Facility (PPIUF) Multi-Donor Trust Fund', 'abbr': 'DFAT', 'grant': 'TF0B9102'}]",,,,,,,,,"-v01:  Edited, anonymous dataset for public distribution.",,,,Version 01 (2026-12-15),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
